@@ -1,0 +1,177 @@
+{
+  "common": {
+    "english": "Անգլերեն",
+    "logout": "Դուրս գալ",
+    "addProduct": "Ավելացնել ապրանք",
+    "create_success": "Հաջողությամբ ստեղծվեց։",
+    "update_success": "Հաջողությամբ թարմացվեց։",
+    "create_failed": "Ստեղծումը ձախողվեց։",
+    "update_failed": "Թարմացումը ձախողվեց։",
+    "agent": "Գործակալ",
+    "upload_failed": "Նկարի վերբեռնումը ձախողվեց կամ չավարտվեց:",
+    "active": "Ակտիվ",
+    "pending": "Սպասող",
+    "inactive": "Անակտիվ",
+    "select_status": "Ընտրեք կարգավիճակը",
+    "status": "Կարգավիճակ",
+    "type": "Տեսակ",
+    "select_type": "Ընտրեք տեսակը",
+    "provider": "Մատակարար",
+    "partner": "Գործընկեր",
+    "client": "Հաճախորդ"
+  },
+
+  "sidebar": {
+    "usersAccess": "Օգտատերեր և Մուտքի Իրավունքներ",
+    "roles": "Դերեր",
+    "users": "Օգտատերեր",
+    "admin": "Ադմին",
+    "providers": "Մատակարարներ",
+    "dashboard": "Վահանակ",
+    "products": "Ապրանքներ",
+    "lessons": "Դասեր",
+    "commission": "Հանձնաժողով",
+    "events": "Միջոցառումներ"
+  },
+
+  "signup": {
+    "title": "Մնում է միայն երկու քայլ։",
+    "info": "Գրանցվում եք որպես",
+    "nameLabel": "Ինչպե՞ս ենք կոչելու Ձեզ։",
+    "namePlaceholder": "Ձեր անունը",
+    "passwordLabel": "Ստեղծեք անվտանգ գաղտնաբառ",
+    "passwordPlaceholder": "Ստեղծեք գաղտնաբառ",
+    "passwordRulesInfo": "Գաղտնաբառը պետք է կազմված լինի առնվազն 8 նիշից։",
+    "continue": "Շարունակել",
+    "agreementPrefix": "Շարունակելով գրանցվել՝ Դուք համաձայնվում եք Revenant-ի",
+    "termsLinkText": "Օգտման կանոններին",
+    "agreementMiddle": "և հաստատում եք, որ ընդունում եք մեր",
+    "privacyLinkText": "Գաղտնիության քաղաքականությունը"
+  },
+  "signin": {
+    "title": "Բարի վերադարձ, Պահուստի Կապիտան",
+    "infoText-1": "Կառավարեք կապիտալը, հետևեք ապրանքներին և խթանեք աճը։",
+    "infoText-2": "Ընդունեք հիմնավորված որոշումներ և առաջնորդեք Ձեր բիզնեսը հաջողության։",
+    "emailPlaceholder": "Մուտքագրեք Ձեր էլ. հասցեն",
+    "passwordPlaceholder": "Գաղտնաբառ",
+    "login": "Մուտք գործել",
+    "needHelp": "Անհրաժեշտ է օգնությո՞ւն մուտք գործելու համար։",
+    "agreementPrefix": "Շարունակելով գրանցվել՝ Դուք համաձայնվում եք Revenant-ի",
+    "termsLinkText": "Օգտման կանոններին",
+    "agreementMiddle": "և հաստատում եք, որ ընդունում եք մեր",
+    "privacyLinkText": "Գաղտնիության քաղաքականությունը"
+  },
+  "form": {
+    "field_is_required": "Այս դաշտը պարտադիր է։",
+    "string_max_length": "Այս դաշտը չպետք է գերազանցի {{maxLength}} նիշ։",
+    "string_min_length": "Խնդրում ենք մուտքագրել առնվազն {{minLength}} նիշ։"
+  },
+
+  "roles": {
+    "title": "Դերեր",
+    "addNewRole": "Ավելացնել Դեր",
+    "name": "Անուն",
+    "createdAt": "Ստեղծման Ամսաթիվ",
+    "deleteRoleConfirmation": "Համոզվա՞ծ եք, որ ցանկանում եք ջնջել այս դերը։",
+    "yes": "Այո",
+    "no": "Ոչ",
+    "selectRole": "Ընտրեք դերը",
+    "searchHere": "Փնտրել այստեղ...",
+    "edit": "",
+    "delete": ""
+  },
+  "roleDetails": {
+    "create-title": "Ստեղծել Դեր",
+    "update-title": "Թարմացնել Դերը",
+    "update-button": "Թարմացնել",
+    "create-button": "Պահպանել",
+    "name": "Անուն",
+    "role": "Դեր",
+    "enterName": "Մուտքագրեք անունը",
+    "selectRole": "Ընտրեք դերը"
+  },
+  "users": {
+    "searchHere": "Որոնել այստեղ...",
+    "users": "Օգտատերեր",
+    "avatar": "Ավատար",
+    "fullName": "Ամբողջական անուն",
+    "email": "Էլ․ հասցե",
+    "createdAt": "Ստեղծման ամսաթիվ"
+  },
+
+  "commission": {
+    "title": "Հանձնաժողով"
+  },
+
+  "events": {
+    "title": "Միջոցառումներ",
+    "newEvents": "Նոր Միջոցառում",
+    "create-title": "Ստեղծել Միջոցառում",
+    "update-title": "Թարմացնել Միջոցառում",
+    "create-button": "Պահպանել",
+    "update-button": "Թարմացնել",
+    "searchHere": "Փնտրել այստեղ...",
+    "imageLabel": "Նկար",
+    "nameLabel": "Անուն",
+    "status": "Կարգավիճակ",
+    "descriptionLabel": "Նկարագրություն",
+    "edit": "Խմբագրել",
+    "delete": "Ջնջել",
+    "yes": "Այո",
+    "no": "Ոչ",
+    "deleteEventConfirmation": "Համոզվա՞ծ եք, որ ցանկանում եք ջնջել այս միջոցառումը:",
+    "details": "Մանրամասներ",
+    "name": "Անուն",
+    "nameRequired": "Խնդրում ենք մուտքագրել միջոցառման անունը",
+    "namePlaceholder": "Անուն",
+    "startDate": "Սկսման Ամսաթիվ",
+    "startDateRequired": "Խնդրում ենք ընտրել սկսման ամսաթիվը",
+    "endDate": "Ավարտի Ամսաթիվ",
+    "endDateRequired": "Խնդրում ենք ընտրել ավարտի ամսաթիվը",
+    "address": "Հասցե",
+    "addressRequired": "Խնդրում ենք մուտքագրել միջոցառման հասցեն",
+    "addressPlaceholder": "Հասցե",
+    "organizerName": "Կազմակերպչի Անուն",
+    "organizerNamePlaceholder": "Կազմակերպչի անուն",
+    "shortDescription": "Կարճ Նկարագրություն",
+    "shortDescriptionPlaceholder": "Տեքստ",
+    "photo": "Լուսանկար",
+    "chooseFile": "Ընտրեք ֆայլ",
+    "fileFormats": "JPEG, PNG և MP4 ֆորմատներ:"
+  },
+
+  "providers": {
+    "title": "Մատակարարներ",
+    "name": "Անուն",
+    "email": "Էլ․ հասցե",
+    "createdAt": "Ստեղծման ամսաթիվ",
+    "edit": "Խմբագրել",
+    "delete": "Ջնջել",
+    "deleteProviderConfirmation": "Վստա՞հ եք, որ ցանկանում եք ջնջել այս մատակարարին:",
+    "addProvider": "Ավելացնել Մատակարար",
+    "create-provider": "Ստեղծել Մատակարար",
+    "create": "Ստեղծել",
+    "emailRequired": "Էլ․ հասցեն պարտադիր է",
+    "emailInvalid": "Մուտքագրեք վավեր էլ․ հասցե",
+    "emailPlaceholder": "Էլ․ հասցե",
+    "type": "Տեսակ",
+    "typeRequired": "Տեսակը պարտադիր է",
+    "selectType": "Ընտրեք տեսակը",
+    "status": "Կարգավիճակ",
+    "statusRequired": "Կարգավիճակը պարտադիր է",
+    "selectStatus": "Ընտրեք կարգավիճակը",
+    "blocked": "Արգելափակված",
+    "createFailed": "Չհաջողվեց ստեղծել մատակարարին",
+    "edit-provider": "Խմբագրել Մատակարարին",
+    "update": "Թարմացնել",
+    "updateFailed": "Չհաջողվեց թարմացնել մատակարարին"
+  },
+
+  "dashboard": {
+    "title": "Վահանակ"
+  },
+  "products": {
+    "title": "Ապրանքներ",
+    "newProduct": "Ավելացնել ապրանք"
+  }
+}
